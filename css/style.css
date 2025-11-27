@@ -1,8 +1,4 @@
-
-
-
-
-*{
+* {
     font-family: Arial, Helvetica, sans-serif;
     padding: 0px;
     margin: 0px;
@@ -11,36 +7,29 @@
 }
 
 
-body{
+body {
     background-color: rgb(192, 165, 218);
     height: 100vh;
     width: 100vw;
-    
+    background-image: linear-gradient(to top, rgba(152, 8, 235, 0.333), rgba(0, 217, 255, 0.192));
+
 }
 
 
-
-
-main{
-    position: relative;
+main {
     height: 100vh;
-    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
-
-main > #login{
-    position: absolute;
-    top:50%;
-    left: 50%;
-    transform: translate(-50%,-50%);
+#login {
 
     background-color: white;
-    width: 250px;
-    height: 500px;
+    width: 300px;
+    height: 530px;
     border-radius: 20px;
-    box-shadow: 0px 0px 10px rgb(87, 87, 87);
-
-    transition: width 0.2s, heigth 0.2s;
+    box-shadow: 0px 0px 10px rgb(0, 0, 0);
 }
 
 
@@ -48,55 +37,76 @@ section #imagem {
     display: block;
     background-image: url('../img/pexels-pixabay-210540.jpg');
     background-size: cover;
+    /*cobrir*/
     background-repeat: no-repeat;
     height: 200px;
-    width: 250px;
+    width: 300px;
     border-top-right-radius: 20px;
     border-top-left-radius: 20px;
 }
 
 
 
-#formulario{
-    display: block;
+#formulario {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
     padding: 10px;
 }
 
 
 
-#formulario h1{
+#formulario h1 {
     text-align: center;
     margin: 10px;
-    font-size: 1,5em;
+    font-size: 1, 5em;
+    margin-bottom: 15px;
 }
 
-#formulario p{
-    font-size: 0.8em;
+#formulario p {
+    font-size: 0.9em;
+    margin-bottom: 15px;
 }
 
-
-#boxBtn{
-    text-align: center;
-}
-
-
-#formulario div >.credencial{
-    margin: 5px;
-    padding: 5px;
+#campoLogin {
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 
+#campoLogin span {
+    font-size: 30px;
+}
 
-#formulario  div > .btn{
+#campoLogin input {
+    height: 30px;
+    margin: 10px 5px;
+}
+
+#boxBtn {
+    margin-top: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+
+
+
+.btn {
     margin-top: 6px;
     height: 30px;
-    width: 120px;
+    width: 200px;
     border: none;
+    border-radius: 5px;
     color: white;
     background-color: rgba(76, 0, 252, 0.432);
 }
 
-.btn:hover{
-    cursor:pointer;
+.btn:hover {
+    cursor: pointer;
     text-decoration: underline;
 }
